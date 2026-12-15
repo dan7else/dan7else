@@ -27,6 +27,6 @@
 
 ### Вайб-кодинг / эксперименты
 - [eye_sentinel](https://github.com/dan7else/eye_sentinel) — терминальный ASCII-глаз с глитч-эффектами *(vibe-coded с ИИ)*
-
+- [crimson_eye](https://github.com/dan7else/crimson_eye) - кровавый глаз выведенный через tkinter *(vibe-coded с ИИ)*
 ## 💬 Контакты
 - Telegram-канал: [dan7else.py](https://t.me/dan7else_py)
