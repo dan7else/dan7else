@@ -1,16 +1,13 @@
-## Hi there 👋
+## Проекты
 
-<!--
-**dan7else/dan7else** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Telegram-боты (aiogram)
+- [first_aiogram_bot](https://github.com/dan7else/first_aiogram_bot) — первый эхо-бот на aiogram
+- [aiogram_practice](https://github.com/dan7else/aiogram_practice) — практика и эксперименты с aiogram
 
-Here are some ideas to get you started:
+### Python-игры и утилиты
+- [Simple Notes App](https://github.com/dan7else/simple-notes-app) — консольные заметки с сохранением в файл
+- [Guess the Number](https://github.com/dan7else/guess-the-number) — игра «угадай число»
+- [Rock-Paper-Scissors](https://github.com/dan7else/Rock-Paper-Scissors) — камень-ножницы-бумага
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Вайб-кодинг / эксперименты
+- [eye_sentinel](https://github.com/dan7else/eye_sentinel) — терминальный ASCII-глаз с глитч-эффектами *(vibe-coded с ИИ)*
