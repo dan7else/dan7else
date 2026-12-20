@@ -19,6 +19,8 @@
 ### Telegram-боты (aiogram)
 - [first_aiogram_bot](https://github.com/dan7else/first_aiogram_bot) — первый эхо-бот на aiogram
 - [aiogram_practice](https://github.com/dan7else/aiogram_practice) — практика и эксперименты с aiogram
+- [set-timer-bot](https://github.com/dan7else/set-timer-bot) - неработающий таймер бот
+- [reply-keyboard-bot](https://github.com/dan7else/reply-keyboard-bot) - бот с replykeyboard
 
 ### Python-игры и утилиты
 - [Simple Notes App](https://github.com/dan7else/simple-notes-app) — консольные заметки с сохранением в файл
