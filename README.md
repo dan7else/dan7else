@@ -19,8 +19,8 @@
 ### Telegram-боты (aiogram)
 - [first_aiogram_bot](https://github.com/dan7else/first_aiogram_bot) — первый эхо-бот на aiogram
 - [aiogram_practice](https://github.com/dan7else/aiogram_practice) — практика и эксперименты с aiogram
-- [set-timer-bot](https://github.com/dan7else/set-timer-bot) - неработающий таймер бот
-- [reply-keyboard-bot](https://github.com/dan7else/reply-keyboard-bot) - бот с replykeyboard
+- [set-timer-bot](https://github.com/dan7else/set-timer-bot) — неработающий таймер бот
+- [reply-keyboard-bot](https://github.com/dan7else/reply-keyboard-bot) — бот с replykeyboard
 
 ### Python-игры и утилиты
 - [Simple Notes App](https://github.com/dan7else/simple-notes-app) — консольные заметки с сохранением в файл
@@ -29,7 +29,7 @@
 
 ### Вайб-кодинг / эксперименты
 - [eye_sentinel](https://github.com/dan7else/eye_sentinel) — терминальный ASCII-глаз с глитч-эффектами *(vibe-coded с ИИ)*
-- [crimson_eye](https://github.com/dan7else/crimson_eye) - кровавый глаз выведенный через tkinter *(vibe-coded с ИИ)*
-- [purple-eye](https://github.com/dan7else/eye-locker) - винлокер(опять с глазом, они мне нравятся) *(vibe-coded с ИИ)*
+- [crimson_eye](https://github.com/dan7else/crimson_eye) — кровавый глаз выведенный через tkinter *(vibe-coded с ИИ)*
+- [purple-eye](https://github.com/dan7else/eye-locker) — винлокер(опять с глазом, они мне нравятся) *(vibe-coded с ИИ)*
 ## 💬 Контакты
 - Telegram-канал: [dan7else.py](https://t.me/dan7else_py)
