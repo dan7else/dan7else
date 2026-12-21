@@ -21,6 +21,7 @@
 - [aiogram_practice](https://github.com/dan7else/aiogram_practice) — практика и эксперименты с aiogram
 - [set-timer-bot](https://github.com/dan7else/set-timer-bot) — неработающий таймер бот
 - [reply-keyboard-bot](https://github.com/dan7else/reply-keyboard-bot) — бот с replykeyboard
+- [FSMContext-bot](https://github.com/dan7else/FSMContext-bot) — бот с FSMContext и ReplyKeyboard
 
 ### Python-игры и утилиты
 - [Simple Notes App](https://github.com/dan7else/simple-notes-app) — консольные заметки с сохранением в файл
